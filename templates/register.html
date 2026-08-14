@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donor Registration</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Donor Registration</h2>
+
+    <form method="POST">
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <input type="number" name="age" placeholder="Age" required>
+
+        <select name="blood_group" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>B+</option>
+            <option>O+</option>
+            <option>AB+</option>
+            <option>A-</option>
+            <option>B-</option>
+            <option>O-</option>
+            <option>AB-</option>
+        </select>
+
+        <input type="text" name="city" placeholder="City" required>
+
+        <input type="text" name="phone" placeholder="Phone Number" required>
+
+        <label>
+            <input type="checkbox" name="willing" value="Yes">
+            I am willing to donate when needed
+        </label>
+
+        <h3>Subscription Plan</h3>
+
+        <select name="subscription">
+            <option value="Free">Free</option>
+            <option value="Premium">Premium</option>
+        </select>
+
+        <button type="submit">Register</button>
+    </form>
+</div>
+
+</body>
+</html>
